@@ -10,7 +10,7 @@
 |Funcional|Seguimiento en tiempo real del pedido y ubicación del repartidor|08|
 |Funcional|Notificaciones push sobre estado del pedido|09|
 |Funcional|Historial de pedidos y reorden rápido|10|
-|Funcional|Chat de asesoría rápida con soporte, expertos o IA|11|
+|Funcional|Chat de asesoría rápida con soporte, expertos|11|
 |Funcional|Registro y verificación de repartidores|12|
 |Funcional|Recepción de pedidos según ubicación y disponibilidad del repartidor|13|
 |Funcional|Navegación GPS integrada para recoger y entregar pedidos|14|
