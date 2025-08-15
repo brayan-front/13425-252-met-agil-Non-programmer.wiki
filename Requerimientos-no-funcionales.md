@@ -10,6 +10,3 @@
 |No Funcional|Soporte multilenguaje (mínimo español e inglés)|08|
 |No Funcional|Tolerancia a fallos y recuperación automática del sistema|09|
 |No Funcional|Integración con API de mapas de alta precisión (Google Maps/Mapbox)|10|
-|No Funcional|Tiempo de respuesta de la IA menor a 3 segundos en 95% de consultas|11|
-|No Funcional|Cumplimiento de normativas de protección de datos para el entrenamiento de la IA|12|
-|No Funcional|Sistema escalable para soportar consultas simultáneas a la IA sin degradar rendimiento|13|
