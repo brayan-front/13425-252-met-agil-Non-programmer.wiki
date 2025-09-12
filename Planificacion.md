@@ -1,3 +1,8 @@
+Puntos de Historia Asignados y Priorización
+Las historias de usuario se organizaron de mayor a menor prioridad, comenzando por las funcionalidades más críticas para el lanzamiento.
+
+
+
 |ID|Historia de usuario|Puntos de historia|Prioridad|
 |-|-|-|-|
 |01|Registrarse de forma segura| 3|Crítica|
