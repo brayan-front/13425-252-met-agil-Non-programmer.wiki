@@ -1,5 +1,5 @@
 # Planificación del Proyecto y Métricas Iniciales
-En esta sección, se detalla la metodología utilizada para estimar el esfuerzo del proyecto. Nuestro objetivo es establecer un punto de referencia claro para que la planificación de cada sprint sea realista y predecible.
+En esta sección, se detalla la metodología utilizada para estimar el esfuerzo del proyecto. Nuestro objetivo es establecer un punto de referencia claro para que la planificación de cada sprint sea viable y colaborativa.
 
 ## Capacidad del Equipo (FTE)
 La capacidad del equipo se mide en Equivalente a Jornada Completa (FTE, por sus siglas en inglés). Esta métrica nos permite cuantificar el trabajo disponible de cada miembro del equipo y consolidarlo en una cifra total. Un valor de 1.0 FTE representa la disponibilidad completa de una persona para trabajar en el proyecto durante el sprint.
