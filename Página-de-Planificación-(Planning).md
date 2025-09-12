@@ -15,7 +15,8 @@ Para nuestro equipo, el cálculo es el siguiente:
 
 Capacidad Total del Equipo:
 
-0.6+1.6+1.0=3.2 FTE
+                                                    `0.6+1.6+1.0=3.2 FTE`
+
 Esto significa que, por cada sprint de dos semanas, nuestro equipo tiene la capacidad de trabajo equivalente a 3.2 personas a tiempo completo. Esta métrica es fundamental para el cálculo de nuestra velocidad.
 
 # Historia de Usuario Base y Justificación
