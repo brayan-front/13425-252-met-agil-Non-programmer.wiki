@@ -9,7 +9,7 @@ Para nuestro equipo, el cálculo es el siguiente:
 * 1 Senior Developer: Con una dedicación del 60%, su capacidad es de 0.6 FTE.
 * 2 Mid Developers: Con una dedicación del 80% cada uno, su capacidad combinada es de 
 
-                                                     0.8+0.8=1.6 FTE
+                                                    `` 0.8+0.8=1.6 FTE
 
 * 1 Junior Developer: Con una dedicación del 100%, su capacidad es de 1.0 FTE.
 
