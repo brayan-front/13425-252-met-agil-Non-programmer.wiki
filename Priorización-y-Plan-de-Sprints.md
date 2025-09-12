@@ -2,6 +2,7 @@ En esta sección se detallan los resultados de la estimación de las historias d
 
 ## Puntos de Historia Asignados y Priorización
 Las historias de usuario se organizaron de mayor a menor prioridad, comenzando por las funcionalidades más críticas para el lanzamiento.
+
 |ID| Historia de Usuario| Puntos de historia| Prioridad |
 
 |-|-|-|-|
