@@ -70,3 +70,6 @@ $$\text{Número de Sprints} = \frac{\text{Puntos totales del Backlog}}{\text{Vel
 ​
 Con un total de 70 puntos de historia en nuestro backlog y una velocidad de equipo de 32 puntos por sprint, el cálculo es el siguientes:
 $$\frac{70}{32} \approx 2.18$$
+
+Dado que los sprints son unidades de tiempo completas, no podemos tener una fracción de un sprint. Por lo tanto, redondeamos al siguiente número entero para asegurar que todas las funcionalidades planificadas puedan ser completadas.
+Conclusión: Se necesitarán un total de 3 sprints para materializar la primera versión de la plataforma digital.
