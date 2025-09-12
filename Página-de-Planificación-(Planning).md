@@ -9,7 +9,7 @@ Para nuestro equipo, el cálculo es el siguiente:
 * 1 Senior Developer: Con una dedicación del 60%, su capacidad es de 0.6 FTE.
 * 2 Mid Developers: Con una dedicación del 80% cada uno, su capacidad combinada es de 
 
-                                                    `` 0.8+0.8=1.6 FTE
+                                                    0.8+0.8=1.6 FTE
 
 * 1 Junior Developer: Con una dedicación del 100%, su capacidad es de 1.0 FTE.
 
@@ -32,5 +32,7 @@ La velocidad del equipo es una métrica que nos indica cuántos puntos de histor
 ### Cálculo de la Velocidad Estimada:
 Para este Sprint 0, se realizó un estimado inicial usando el siguiente criterio: se consideró que una persona a tiempo completo (1 FTE) puede completar aproximadamente 10 puntos de historia por sprint.
 Velocidad del Equipo = (Capacidad Total) x (Puntos de Historia por FTE)
-                                                    3.2×10 puntos/FTE=32 puntos por sprint
+
+                                                    `3.2×10 puntos/FTE=32 puntos por sprint`
+
 Este cálculo nos da un punto de partida para la planificación de los próximos sprints. A medida que el equipo avance, esta velocidad se ajustará basándose en el trabajo real completado, lo que nos permitirá hacer proyecciones cada vez más precisas.
