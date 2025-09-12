@@ -1,8 +1,3 @@
-En esta sección se detallan los resultados de la estimación de las historias de usuario y se presenta el plan de sprints para la primera versión de la plataforma digital. La priorización se realizó utilizando la técnica de PlanIT Poker, donde el equipo asignó puntos de historia a cada funcionalidad basándose en la complejidad, el esfuerzo y la incertidumbre.
-
-## Puntos de Historia Asignados y Priorización
-Las historias de usuario se organizaron de mayor a menor prioridad, comenzando por las funcionalidades más críticas para el lanzamiento.
-
 |ID| Historia de Usuario| Puntos de historia| Prioridad |
 
 |-|-|-|-|
@@ -19,6 +14,3 @@ Las historias de usuario se organizaron de mayor a menor prioridad, comenzando p
 |10|Revisar y buscar usuarios registrados. | 5 | Baja|
 |11|Bloquear o desbloquear cuentas. | 8 | Baja|
 |04|Consultar el historial detallado de transacciones. | 8 | Baja|
-
-
-Total de Puntos de Historia del Backlog: 70 puntos
