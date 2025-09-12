@@ -21,3 +21,53 @@ Las historias de usuario se organizaron de mayor a menor prioridad, comenzando p
 |04|Consultar el historial detallado de transacciones| 8| Baja|
 
 Total de Puntos de Historia del Backlog: 70 puntos
+
+## Plan de Entregas por Sprints
+Con una velocidad de equipo de 32 puntos por sprint (calculada en la página de Planificación), el proyecto requerirá 3 sprints para completar las funcionalidades de la primera versión. A continuación, se muestra una distribución tentativa de las historias de usuario en cada sprint.
+### Sprint 1: Funcionalidades Mínimas Viables (MVP)
+
+Historias:
+
+* ID 01: Registrarse de forma segura (3 puntos)
+* ID 03: Ver un resumen de mi cuenta (5 puntos)
+* ID 02: Actualizar mis datos personales (2 puntos)
+* ID 07: Recibir notificaciones claras (3 puntos)
+* ID 12: Cambiar mi contraseña de manera segura (2 puntos)
+
+Total de Puntos: 15 puntos.
+
+Justificación: Se priorizan las funcionalidades de registro, acceso y visualización, que son esenciales para que el usuario pueda interactuar con la plataforma desde el primer momento.
+
+### Sprint 2: Soporte y Gestión de la Cuenta
+
+Historias:
+
+* ID 08: Enviar una solicitud de soporte en línea (3 puntos)
+* ID 09: Ver el estado de mis solicitudes (5 puntos)
+* ID 10: Revisar y buscar usuarios registrados (5 puntos)
+* ID 11: Bloquear o desbloquear cuentas (8 puntos)
+
+Total de Puntos: 21 puntos.
+
+Justificación: Se añaden las funcionalidades de soporte para el usuario y las herramientas de administración para la organización.
+
+Sprint 3: Funcionalidades Avanzadas
+
+Historias:
+
+* ID 05: Pagar servicios básicos a través de la plataforma (13 puntos)
+* ID 06: Realizar transferencias de dinero (13 puntos)
+* ID 04: Consultar el historial detallado de transacciones (8 puntos)
+* Total de Puntos: 34 puntos.
+
+Justificación: En el último sprint se abordan las funcionalidades más complejas y que requieren mayor esfuerzo, como las transacciones financieras y la consulta de historial detallado, que complementan el producto final.
+
+
+## Proyección Total de Sprints
+Para determinar el número total de sprints necesarios, utilizamos la siguiente fórmula:
+
+               `$$\text{Número de Sprints} = \frac{\text{Puntos totales del Backlog}}{\text{Velocidad del Equipo}}$$`
+​
+Con un total de 70 puntos de historia en nuestro backlog y una velocidad de equipo de 32 puntos por sprint, el cálculo es el siguiente:
+
+                                  ` $$\frac{70}{32} \approx 2.18$$`
