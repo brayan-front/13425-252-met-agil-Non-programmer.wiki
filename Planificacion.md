@@ -12,3 +12,5 @@
 |10|Revisar y buscar usuarios registrados| 5| Baja|
 |11|Bloquear o desbloquear cuentas | 8| Baja|
 |04|Consultar el historial detallado de transacciones| 8| Baja|
+
+Total de Puntos de Historia del Backlog: 70 puntos
