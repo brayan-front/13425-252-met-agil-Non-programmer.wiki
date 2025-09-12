@@ -66,8 +66,8 @@ Justificación: En el último sprint se abordan las funcionalidades más complej
 ## Proyección Total de Sprints
 Para determinar el número total de sprints necesarios, utilizamos la siguiente fórmula:
 
-               `$$\text{Número de Sprints} = \frac{\text{Puntos totales del Backlog}}{\text{Velocidad del Equipo}}$$`
+               $$\text{Número de Sprints} = \frac{\text{Puntos totales del Backlog}}{\text{Velocidad del Equipo}}$$
 ​
 Con un total de 70 puntos de historia en nuestro backlog y una velocidad de equipo de 32 puntos por sprint, el cálculo es el siguiente:
 
-                                  ` $$\frac{70}{32} \approx 2.18$$`
+                                  $$\frac{70}{32} \approx 2.18$$
